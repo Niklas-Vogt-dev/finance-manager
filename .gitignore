@@ -1,0 +1,18 @@
+# Build-Dateien
+*.exe
+*.obj
+*.o
+
+# Temporäre Dateien
+*.tmp
+
+# Programm-/Compiler-Ausgaben
+build/
+bin/
+obj/
+
+# VS Code
+.vscode/
+
+# Persönliche/temporäre Dateien
+*.log
